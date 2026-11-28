@@ -1,27 +1,4 @@
 
-# OpenImages Detection – Minimal Complete Project
-
-This is a small, **end-to-end demo** wrapped around your TFDS dataset builder for **Open Images Challenge 2019 (Detection Track)**. It focuses on:
-- Using your dataset builder to load images + bounding boxes with `tf.data`
-- Running **inference** with a TF‑Hub SSD detector
-- Visualizing predictions
-- Computing a toy **mAP@0.5** metric (simple evaluator for demo purposes)
-
-> ⚠️ Note: This is a lightweight demo (inference + evaluation). Full training from scratch for Open Images is large/expensive and out-of-scope here, but you can plug in your own Keras/TF models using `data_pipeline.py`.
-
-## Layout
-```
-src/
-  dataset_builder/           # your builder + dataset README + metadata
-  data_pipeline.py           # tf.data pipeline from TFDS examples
-  infer_tfhub.py             # TF-Hub SSD MobileNet V2 inference wrapper
-  visualize.py               # drawing boxes utility
-  evaluate_map.py            # simple mAP@0.5 (IoU>=0.5) evaluator
-  main.py                    # CLI: visualize & evaluate
-README.md
-requirements.txt
-config.yaml
-```
 
 ## Quickstart
 
